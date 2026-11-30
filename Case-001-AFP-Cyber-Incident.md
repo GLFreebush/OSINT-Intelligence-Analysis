@@ -91,6 +91,31 @@ Priority gaps include the incident timeline, official confirmations, operational
 
 ## 9. Sources and Evidence Register
 
+### SRC-001 — The Record
+
+**Source:** The Record
+
+**Publication date:** November 27, 2026
+
+**URL:** https://therecord.media/france-afp-hit-by-cyberattack
+
+**Source classification:** Secondary reporting citing information attributed to AFP management.
+
+**Verification status:** Source identified; underlying claims require further corroboration.
+
+**Analytical limitation:** Repetition of AFP management's statements by other outlets does not constitute independent confirmation.
+
+**Source:** The Record
+
+**Publication date:** November 27, 2026
+
+**URL:** https://therecord.media/france-afp-hit-by-cyberattack
+
+**Source classification:** Secondary reporting citing information attributed to AFP management.
+
+**Verification status:** Source identified; underlying claims require further corroboration.
+
+**Analytical limitation:** Repetition of AFP management's statements by other outlets does not constitute independent confirmation.
 Sources will be recorded with their original URLs, publication dates, collection dates, claims supported, and verification status.
 
 No unverified social media post will be treated as an official confirmation.
