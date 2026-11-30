@@ -77,6 +77,21 @@ For each significant claim, assess:
 
 **Intelligence gap:** Additional authoritative reporting, technical findings, or official statements are required to determine whether data was accessed or exfiltrated.
 
+### Finding 002 — AFP Forum Operational Disruption
+
+**Assessment:** AFP Forum was reportedly taken offline as a precautionary containment measure following detection of a cyber intrusion.
+
+**Evidence:** According to AFP management statements reported by The Record on November 27, 2026, AFP's security teams took the platform offline after detecting the intrusion.
+
+**Analytical judgment:** The available reporting attributes the shutdown to AFP's containment response. It does not establish that attackers directly disabled the platform.
+
+**Confidence:** High confidence that AFP management reported a precautionary shutdown. The underlying technical sequence has not been independently verified.
+
+**Source:** SRC-001 — The Record.
+
+**Intelligence gap:** Further technical evidence would be needed to establish the full scope of the intrusion, affected systems, and recovery timeline.
+
+
 ## 6. Alternative Explanations and Analytical Limitations
 
 **Status:** Pending analysis.
