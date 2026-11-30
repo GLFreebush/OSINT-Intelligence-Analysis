@@ -63,9 +63,19 @@ For each significant claim, assess:
 
 ## 5. Verified Findings
 
-**Status:** Pending verification.
+### Finding 001 — Data Exfiltration Status
 
-No incident-specific finding will be classified as independently verified until supporting evidence has been examined and documented.
+**Assessment:** Data exfiltration remains unconfirmed.
+
+**Evidence:** The Record's November 27, 2026 reporting does not establish whether information was stolen during the reported AFP cyber incident.
+
+**Analytical judgment:** Available reporting is insufficient to conclude that data exfiltration occurred or did not occur.
+
+**Confidence:** High confidence in the assessment that the reviewed source leaves this question unresolved; no determination regarding actual data exfiltration.
+
+**Source:** SRC-001 — The Record.
+
+**Intelligence gap:** Additional authoritative reporting, technical findings, or official statements are required to determine whether data was accessed or exfiltrated.
 
 ## 6. Alternative Explanations and Analytical Limitations
 
