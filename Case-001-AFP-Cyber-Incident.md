@@ -1,0 +1,104 @@
+
+# Case 001 — Agence France-Presse (AFP) Cyber Incident
+
+**Portfolio:** OSINT & Intelligence Analysis  
+**Case ID:** OSINT-001  
+**Analyst:** Kristina Hauser  
+**Status:** Draft — Source Verification Pending  
+**Assessment Type:** Independent Open-Source Intelligence Analysis
+
+## 1. Intelligence Requirement
+
+**Primary intelligence question:**
+
+What can be verified about the November 2026 cyber incident involving Agence France-Presse (AFP), and what remains unknown about its impact, scope, and potential data exposure?
+
+### Supporting Questions
+
+- What happened, and when was it first reported?
+- What has Agence France-Presse officially confirmed about the incident?
+- What operational disruptions have been documented?
+- Is there verified evidence of unauthorized access or data exfiltration?
+- Are multiple reports independently corroborated, or do they repeat the same original source?
+
+## 2. Scope and Collection Methodology
+
+This assessment examines publicly available information related to the reported AFP cyber incident.
+
+The original collection exercise included searches across Facebook, X, Reddit, and Bluesky.
+
+### Collection Principles
+
+- Record the publication date and collection date for each source.
+- Identify the original publisher or reporting authority.
+- Distinguish firsthand statements from secondary reporting.
+- Trace significant claims to their earliest identifiable source.
+- Compare reporting across platforms without assuming that repeated claims constitute independent verification.
+- Preserve conflicting information and unresolved questions.
+
+## 3. Initial Collection Observations
+
+The following observations are preliminary leads from the original OSINT exercise, not independently verified findings.
+
+| Platform | Initial Observation | Verification Status |
+|---|---|---|
+| Facebook | Reports circulated concerning an AFP cyber incident | Pending |
+| X | Accounts circulated claims concerning system disruption and potential cybersecurity risks | Pending |
+| Reddit | Discussions repeated incident-related reporting and commentary | Pending |
+| Bluesky | News-oriented accounts circulated incident reporting | Pending |
+
+**Analyst caution:** Similar reporting across several platforms may originate from a single source. Cross-platform repetition alone does not establish independent corroboration.
+
+## 4. Source Reliability and Corroboration
+
+**Status:** Pending source review.
+
+For each significant claim, assess:
+
+1. Original source and identifiable author or organization.
+2. Direct evidence versus secondhand reporting.
+3. Publication chronology and attribution.
+4. Independent corroboration.
+5. Contradictions, missing information, and potential reporting limitations.
+
+## 5. Verified Findings
+
+**Status:** Pending verification.
+
+No incident-specific finding will be classified as independently verified until supporting evidence has been examined and documented.
+
+## 6. Alternative Explanations and Analytical Limitations
+
+**Status:** Pending analysis.
+
+Potential explanations will be evaluated only where supported by collected evidence.
+
+The assessment will distinguish confirmed events, plausible interpretations, unsupported claims, and unresolved intelligence gaps.
+
+## 7. Intelligence Assessment
+
+**Overall judgment:** Pending evidence evaluation.
+
+**Confidence level:** Not yet assigned.
+
+**Basis for confidence:** To be documented following source verification.
+
+## 8. Intelligence Gaps and Collection Priorities
+
+**Status:** Pending source review.
+
+Priority gaps include the incident timeline, official confirmations, operational impacts, potential unauthorized access, and reported data exposure.
+
+## 9. Sources and Evidence Register
+
+Sources will be recorded with their original URLs, publication dates, collection dates, claims supported, and verification status.
+
+No unverified social media post will be treated as an official confirmation.
+
+## 10. Professional and Ethical Limitations
+
+This case study uses publicly available information for independent educational and professional analysis.
+
+It does not represent an official AFP investigation, government intelligence assessment, or authorized forensic examination.
+
+No private accounts, restricted systems, or nonpublic records will be accessed.
