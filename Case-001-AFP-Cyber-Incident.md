@@ -125,11 +125,21 @@ The best-supported hypothesis should not be interpreted as a complete or definit
 
 ## 7. Intelligence Assessment
 
-**Overall judgment:** Pending evidence evaluation.
+### Overall Judgment
 
-**Confidence level:** Not yet assigned.
+On November 26, 2026, AFP management confirmed a cyber intrusion targeting AFP Forum during the preceding night. AFP took the platform offline as a precautionary containment measure and engaged external cybersecurity professionals to investigate the incident.
 
-**Basis for confidence:** To be documented following source verification.
+As of November 27, AFP Forum remained unavailable, although alternative methods of accessing content were reportedly available to subscribers.
+
+The attack method, threat actor, extent of unauthorized access, potential data exfiltration, and recovery timeline remain undetermined within the reviewed evidence.
+
+### Confidence Assessment
+
+**Confidence level:** Moderate.
+
+**Basis for confidence:** Statements attributed to AFP management support the occurrence of a cyber intrusion. However, the absence of independently reviewed forensic evidence limits confidence in the overall assessment. Alternative contributing factors cannot be conclusively eliminated.
+
+**Source:** SRC-001 — The Record.
 
 ## 8. Intelligence Gaps and Collection Priorities
 
