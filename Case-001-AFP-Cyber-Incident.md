@@ -61,7 +61,7 @@ The AFP Forum maintenance notice supports the reported unavailability of the pla
 
 ### Source Authority
 
-AFP management is positioned to possess direct organizational knowledge of the reported incident. High confidence is assigned to the occurrence of a cyber intrusion based on the attributed management statement, while acknowledging the absence of independently reviewed technical evidence.
+AFP management is positioned to possess direct organizational knowledge of the reported incident. Moderate confidence is assigned to the occurrence of a cyber intrusion based on the attributed management statement, while acknowledging the absence of independently reviewed technical evidence.
 
 ### Analytical Limitations
 
