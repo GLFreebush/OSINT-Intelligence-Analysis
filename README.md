@@ -33,15 +33,20 @@ Each investigation follows six stages:
 
 ### Case 001 — Agence France-Presse Cyber Incident
 
-**Status:** Analysis in development
+**Status:** Completed — Open-Source Intelligence Assessment
 
-A cross-platform OSINT investigation examining public reporting about a cyber incident involving Agence France-Presse (AFP), an international news agency.
+A cross-platform OSINT investigation examining the reported November 2026 cyber incident involving Agence France-Presse (AFP).
 
-The investigation focuses on source attribution, corroboration, reported operational impacts, and the distinction between confirmed information and unresolved claims.
+**Analytical focus:**
+- Source reliability and dependency
+- Independent corroboration
+- Competing hypotheses
+- Confidence assessment
+- Intelligence gaps and collection priorities
 
-**Assessment:** To be published following source verification.
+**Overall confidence:** Moderate.
 
-**Assessment:** To be published following source verification.
+[Read the Full Intelligence Assessment](./Case-001-AFP-Cyber-Incident.md)
 
 ## Analytical Standards
 
