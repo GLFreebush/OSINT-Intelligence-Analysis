@@ -51,15 +51,21 @@ The following observations are preliminary leads from the original OSINT exercis
 
 ## 4. Source Reliability and Corroboration
 
-**Status:** Pending source review.
+### Source Dependency
 
-For each significant claim, assess:
+Multiple publications reporting information originating from the same AFP management statement do not constitute independent corroboration. Repetition does not establish accuracy.
 
-1. Original source and identifiable author or organization.
-2. Direct evidence versus secondhand reporting.
-3. Publication chronology and attribution.
-4. Independent corroboration.
-5. Contradictions, missing information, and potential reporting limitations.
+### Direct Observation
+
+The AFP Forum maintenance notice supports the reported unavailability of the platform. However, it does not independently establish the cause of the disruption or whether data was compromised.
+
+### Source Authority
+
+AFP management is positioned to possess direct organizational knowledge of the reported incident. High confidence is assigned to the occurrence of a cyber intrusion based on the attributed management statement, while acknowledging the absence of independently reviewed technical evidence.
+
+### Analytical Limitations
+
+Source authenticity, authority, and factual accuracy must be evaluated separately. Independent technical evidence would strengthen the assessment.
 
 ## 5. Verified Findings
 
@@ -130,17 +136,6 @@ Priority gaps include the incident timeline, official confirmations, operational
 
 **Analytical limitation:** Repetition of AFP management's statements by other outlets does not constitute independent confirmation.
 
-**Source:** The Record
-
-**Publication date:** November 27, 2026
-
-**URL:** https://therecord.media/france-afp-hit-by-cyberattack
-
-**Source classification:** Secondary reporting citing information attributed to AFP management.
-
-**Verification status:** Source identified; underlying claims require further corroboration.
-
-**Analytical limitation:** Repetition of AFP management's statements by other outlets does not constitute independent confirmation.
 Sources will be recorded with their original URLs, publication dates, collection dates, claims supported, and verification status.
 
 No unverified social media post will be treated as an official confirmation.
