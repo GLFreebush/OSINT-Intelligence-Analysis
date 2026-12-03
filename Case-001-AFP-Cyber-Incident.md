@@ -100,11 +100,28 @@ Source authenticity, authority, and factual accuracy must be evaluated separatel
 
 ## 6. Alternative Explanations and Analytical Limitations
 
-**Status:** Pending analysis.
+### Competing Hypotheses
 
-Potential explanations will be evaluated only where supported by collected evidence.
+| Hypothesis | Evidentiary Support |
+|---|---|
+| Routine maintenance | Plausible but unsupported as the underlying cause. |
+| Intentional shutdown | Supported by statements attributed to AFP management. |
+| Unrelated technical failure | Plausible but lacks supporting evidence. |
 
-The assessment will distinguish confirmed events, plausible interpretations, unsupported claims, and unresolved intelligence gaps.
+### Analytical Judgment
+
+An intentional shutdown for containment purposes is the best-supported explanation based on the available evidence.
+
+However, the available information does not establish the complete technical circumstances surrounding the incident. Alternative explanations and contributing factors cannot be conclusively eliminated.
+
+### Analytical Limitations
+
+- Absence of independently reviewed forensic evidence.
+- Limited visibility into internal systems and incident response activities.
+- Dependence on statements attributed to AFP management.
+- Incomplete understanding of the technical sequence of events.
+
+The best-supported hypothesis should not be interpreted as a complete or definitive explanation of the incident.
 
 ## 7. Intelligence Assessment
 
