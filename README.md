@@ -31,13 +31,15 @@ Each investigation follows six stages:
 
 ## Intelligence Case Studies
 
-### Case 001 — Australian Federal Police Cyber Incident
+### Case 001 — Agence France-Presse Cyber Incident
 
 **Status:** Analysis in development
 
-A cross-platform OSINT investigation examining public reporting about a cyber incident involving the Australian Federal Police.
+A cross-platform OSINT investigation examining public reporting about a cyber incident involving Agence France-Presse (AFP), an international news agency.
 
 The investigation focuses on source attribution, corroboration, reported operational impacts, and the distinction between confirmed information and unresolved claims.
+
+**Assessment:** To be published following source verification.
 
 **Assessment:** To be published following source verification.
 
