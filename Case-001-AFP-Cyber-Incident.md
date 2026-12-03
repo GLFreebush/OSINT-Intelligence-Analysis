@@ -141,11 +141,7 @@ The attack method, threat actor, extent of unauthorized access, potential data e
 
 **Source:** SRC-001 — The Record.
 
-## 8. Intelligence Gaps and Collection Priorities
-
-**Status:** Pending source review.
-
-Priority gaps include the incident timeline, official confirmations, operational impacts, potential unauthorized access, and reported data exposure.
+Complete overall intelligence and confidence assessment
 
 ## 9. Sources and Evidence Register
 
