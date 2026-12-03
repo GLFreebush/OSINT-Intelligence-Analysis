@@ -143,6 +143,31 @@ The attack method, threat actor, extent of unauthorized access, potential data e
 
 Complete overall intelligence and confidence assessment
 
+## 8. Intelligence Gaps and Collection Priorities
+
+### Priority Intelligence Requirements
+
+- Identify the external cybersecurity organization engaged by AFP.
+- Obtain publicly available preliminary investigative findings.
+- Determine whether a threat actor has been identified or attributed responsibility.
+- Establish whether information was accessed, compromised, or exfiltrated.
+- Determine the anticipated operational recovery timeline.
+- Identify independently corroborated evidence.
+
+### Proposed Collection Strategy
+
+- Monitor official AFP communications and AFP Forum status updates.
+- Review public statements from the external cybersecurity organization once identified.
+- Examine French and international news reporting, tracing significant claims to their original sources.
+- Review publicly available cybersecurity and threat intelligence reporting.
+- Conduct further open-source research into any identified or alleged threat actors, while distinguishing claims of responsibility from verified attribution.
+
+### Collection Approach
+
+Collection priorities will be reassessed as new information becomes available. Newly identified sources and investigative findings may generate additional intelligence requirements.
+
+All collection activities will remain limited to publicly accessible information.
+
 ## 9. Sources and Evidence Register
 
 ### SRC-001 — The Record
