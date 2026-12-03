@@ -172,21 +172,29 @@ All collection activities will remain limited to publicly accessible information
 
 ### SRC-001 — The Record
 
-**Source:** The Record
+**Publisher:** The Record — Recorded Future News
+
+**Author:** Daryna Antoniuk
+
+**Article title:** Cyberattack disrupts global news distribution platform at France’s AFP
 
 **Publication date:** November 27, 2026
 
+**Review date:** December 3, 2026
+
 **URL:** https://therecord.media/france-afp-hit-by-cyberattack
 
-**Source classification:** Secondary reporting citing information attributed to AFP management.
+**Source classification:** Secondary reporting.
 
-**Verification status:** Source identified; underlying claims require further corroboration.
+**Source dependencies:**
 
-**Analytical limitation:** Repetition of AFP management's statements by other outlets does not constitute independent confirmation.
+- AFP management statement via GMA Network.
+- Le Figaro reporting.
+- AFP Forum maintenance notice, as reported by The Record.
 
-Sources will be recorded with their original URLs, publication dates, collection dates, claims supported, and verification status.
+**Verification status:** Article reviewed; underlying technical claims not independently verified.
 
-No unverified social media post will be treated as an official confirmation.
+**Analytical limitation:** Repetition of information originating from AFP management does not constitute independent corroboration.
 
 ## 10. Professional and Ethical Limitations
 
